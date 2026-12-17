@@ -10,7 +10,7 @@
 ![Bootable](https://img.shields.io/badge/Bootable%20USB-UEFI%20x64-7c3aed)
 ![Offline](https://img.shields.io/badge/runs-offline-111827)
 
-[Website](https://mobile-ai-website.vercel.app) · [Download](https://github.com/aiprojects2060/mobile-ai-releases/releases/latest) · [Phone, PC or USB stick](#on-your-phone-your-pc-or-a-usb-stick) · [What it does](#what-it-does) · [The AI Pool](#the-ai-pool) · [Install](#install) · [Requirements](#requirements)
+[Website](https://mobile-ai-website.vercel.app) · [Download](https://github.com/aiprojects2060/mobile-ai-releases/releases/latest) · [Phone, PC or USB stick](#on-your-phone-your-pc-or-a-usb-stick) · [Watch it work](#watch-it-work) · [What it does](#what-it-does) · [The AI Pool](#the-ai-pool) · [Install](#install) · [Requirements](#requirements)
 
 <br>
 
@@ -35,6 +35,16 @@ Mobile AI is not only a phone app. It comes as three apps, and all three join th
 | **Bootable app** | Any 64-bit PC, from a USB stick | The same desktop app, with no operating system to install. The stick carries its own small system, so the PC starts from the USB stick straight into Mobile AI. Windows is not needed, and the PC's own disks stay as they are unless you choose one for the pool's drive. |
 
 A PC with the desktop app or the bootable app is a full member of the AI Pool. Its cores, its memory and its storage join the pool, as a phone's do.
+
+## Watch it work
+
+<div align="center">
+
+<img src="docs/clips/pool.webp" width="24%" alt="The AI Pool screen: three devices, 44 of 52 GB of pool memory in use, a 35-billion-parameter model loaded"> <img src="docs/clips/search.webp" width="24%" alt="The chat: the model thinks, searches the web and reads the pages it found"> <img src="docs/clips/answer.webp" width="24%" alt="The answer as it is written, with numbered citations"> <img src="docs/clips/sources.webp" width="24%" alt="The sources of the answer, each with how much the answer uses it">
+
+<sub>Recorded on a phone. The AI Pool of a phone, a Windows PC and a second phone runs a 35-billion-parameter model of 23.1 GB. The model thinks, searches the web, answers with citations and lists its sources.</sub>
+
+</div>
 
 ## What it does
 
