@@ -1,0 +1,114 @@
+<div align="center">
+
+# Mobile AI
+
+**Private AI that runs on your own devices. Join your phones and PCs into one AI computer.**
+
+[![Latest release](https://img.shields.io/github/v/release/aiprojects2060/mobile-ai-releases?label=release&color=0ea5e9)](https://github.com/aiprojects2060/mobile-ai-releases/releases/latest)
+![Android](https://img.shields.io/badge/Android-12%2B%20arm64-3ddc84?logo=android&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-x64-0078d4?logo=windows&logoColor=white)
+![Bootable](https://img.shields.io/badge/Bootable%20USB-UEFI%20x64-7c3aed)
+![Offline](https://img.shields.io/badge/runs-offline-111827)
+
+[Download](https://github.com/aiprojects2060/mobile-ai-releases/releases/latest) · [What it does](#what-it-does) · [The AI Pool](#the-ai-pool) · [Install](#install) · [Requirements](#requirements)
+
+<br>
+
+<img src="docs/screens/home.png" width="19%" alt="Home screen"> <img src="docs/screens/ai-pool.png" width="19%" alt="The AI Pool page"> <img src="docs/screens/chat-search.png" width="19%" alt="Chat that searches the web"> <img src="docs/screens/answer.png" width="19%" alt="An answer with its sources"> <img src="docs/screens/sources.png" width="19%" alt="The sources of an answer">
+
+<sub>Real screens from a phone. The model in the chat is a 35-billion-parameter model that runs on the AI Pool of a phone, a PC and a second phone.</sub>
+
+</div>
+
+## In one paragraph
+
+Mobile AI runs open AI models on hardware that you own: your phone, your PC, or a PC that starts from a USB stick. No cloud account and no subscription. Your prompts, your files and your answers stay on your devices. When one device is too small for a model, Mobile AI joins several devices into the **AI Pool**. The pool adds the processors, the memory and the storage of every device and runs the model as one computer.
+
+## What it does
+
+| Area | What you get |
+|---|---|
+| **Chat** | Talk with a local model. The model can think, search the web, read the pages it found and give the sources of its answer. Voice in and voice out. |
+| **Models** | Find, download and import open models from Hugging Face. The app tells you which models fit the device and how well they run. |
+| **AI Pool** | Join phones and PCs into one AI computer. Run models that are too big for any single device. |
+| **Voice Studio** | Speech to text, text to speech and your own voices, with a consent recording before a voice is cloned. |
+| **Images and video** | Make images from text, and video from text and images, on the device. |
+| **Transcribe** | Turn recordings into text. |
+| **Server** | Use the device as an AI server on your network. It speaks the OpenAI and Ollama formats, so the tools that you use now connect with only an address. |
+| **Device** | See the memory, the battery, the heat and the speed of the device while models run. |
+
+## The AI Pool
+
+The pool is one computer that is made from many devices.
+
+- **One processor.** Each device that joins adds its processor cores to the pool. The model's work goes over all of them.
+- **One memory.** Each device gives 80% of its free memory. The pool uses the sum for the model and its context.
+- **One drive.** A model in the pool is stored over the devices, so a device does not need room for the whole model.
+- **Any device can join or leave.** Nobody owns the pool. Add a phone, a laptop or a PC, and the pool gets bigger.
+
+The screens above show a 23 GB model with 35 billion parameters. It runs on the AI Pool of a phone (Ace 2 Pro), a Windows PC and a second phone (realme 7 Pro), with 52 GB of pool memory. No single one of these devices can hold that model.
+
+## Downloads
+
+Every release has three files. Take the one for your device from the [latest release](https://github.com/aiprojects2060/mobile-ai-releases/releases/latest).
+
+| File | For | What it is |
+|---|---|---|
+| `Mobile-AI-<version>-android-arm64.apk` | Android phones and tablets | The Mobile AI app. |
+| `Mobile-AI-PC-<version>-windows-x64.zip` | Windows PCs | The PC app. Unzip and start it. No installer. |
+| `Mobile-AI-Boot-<version>-x64.img.zip` | Any 64-bit PC | The bootable app. The PC starts from a USB stick straight into Mobile AI. Windows is not touched. |
+
+Each release also has `SHA256SUMS.txt`, with the SHA-256 hash of each file.
+
+## Install
+
+### Android
+
+1. Download the APK on the phone.
+2. Open it. If Android asks, allow installs from your browser or your file app.
+3. Open Mobile AI and pick a model.
+
+### Windows PC
+
+1. Download the PC zip and unzip it to a folder.
+2. Open the folder `Mobile AI` and start `Mobile AI.exe`.
+3. If Windows SmartScreen asks, select **More info**, then **Run anyway**.
+
+### Bootable USB stick
+
+The bootable app turns any 64-bit PC into a part of the AI Pool. All of the PC's memory and processor go to the AI. It does not change the PC's own disks unless you choose a disk for the pool's drive.
+
+1. Download the boot zip and unzip it. You get one `.img` file.
+2. Write the `.img` file to a USB stick of 4 GB or more with [balenaEtcher](https://etcher.balena.io/) or [Rufus](https://rufus.ie/). This erases the stick.
+3. Start the PC from the stick (the PC's boot menu key is often F12, F11, F8 or Esc).
+4. The app asks for a name for the PC and for a network: Wi-Fi or cable. Then it opens.
+
+Secure Boot can stay on. The stick starts with a signed boot loader.
+
+## Requirements
+
+| | Minimum |
+|---|---|
+| Android | Android 12 or later, 64-bit ARM (arm64-v8a) |
+| Windows | Windows 10 or 11, 64-bit (x64) |
+| Bootable USB | A 64-bit PC that starts by UEFI, a USB stick of 4 GB or more |
+| AI Pool | The devices on the same network |
+
+Bigger models need more memory. With the AI Pool, the memory of all devices counts.
+
+## Privacy
+
+- The models run on your devices. Your prompts and answers do not go to a cloud AI service.
+- No account and no sign-in.
+- Settings > Privacy has a network log of every call that the app makes, and a switch that blocks all internet use by the app.
+- An app lock with your fingerprint or face is available.
+
+## Source code
+
+This repository holds the releases only. The source code of Mobile AI is not public.
+
+## License
+
+Copyright © 2026 Mobile AI. All rights reserved. You may download and use the released files. You may not copy, change, sell or give out the files, or take them apart, without written permission.
+
+The models that you run have their own licenses. Read the license of each model before you use it.
