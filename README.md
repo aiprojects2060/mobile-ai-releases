@@ -10,7 +10,7 @@
 ![Bootable](https://img.shields.io/badge/Bootable%20USB-UEFI%20x64-7c3aed)
 ![Offline](https://img.shields.io/badge/runs-offline-111827)
 
-[Download](https://github.com/aiprojects2060/mobile-ai-releases/releases/latest) · [What it does](#what-it-does) · [The AI Pool](#the-ai-pool) · [Install](#install) · [Requirements](#requirements)
+[Website](https://mobile-ai-website.vercel.app) · [Download](https://github.com/aiprojects2060/mobile-ai-releases/releases/latest) · [What it does](#what-it-does) · [The AI Pool](#the-ai-pool) · [Install](#install) · [Requirements](#requirements)
 
 <br>
 
