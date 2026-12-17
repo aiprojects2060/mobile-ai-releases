@@ -10,7 +10,7 @@
 ![Bootable](https://img.shields.io/badge/Bootable%20USB-UEFI%20x64-7c3aed)
 ![Offline](https://img.shields.io/badge/runs-offline-111827)
 
-[Website](https://mobile-ai-website.vercel.app) · [Download](https://github.com/aiprojects2060/mobile-ai-releases/releases/latest) · [What it does](#what-it-does) · [The AI Pool](#the-ai-pool) · [Install](#install) · [Requirements](#requirements)
+[Website](https://mobile-ai-website.vercel.app) · [Download](https://github.com/aiprojects2060/mobile-ai-releases/releases/latest) · [Phone, PC or USB stick](#on-your-phone-your-pc-or-a-usb-stick) · [What it does](#what-it-does) · [The AI Pool](#the-ai-pool) · [Install](#install) · [Requirements](#requirements)
 
 <br>
 
@@ -23,6 +23,18 @@
 ## In one paragraph
 
 Mobile AI runs open AI models on hardware that you own: your phone, your PC, or a PC that starts from a USB stick. No cloud account and no subscription. The models, your chats and your files stay on your devices. When one device is too small for a model, Mobile AI joins several devices into the **AI Pool**. The pool adds the processors, the memory and the storage of every device and runs the model as one computer.
+
+## On your phone, your PC or a USB stick
+
+Mobile AI is not only a phone app. It comes as three apps, and all three join the same AI Pool.
+
+| App | Runs on | What it is |
+|---|---|---|
+| **Mobile app** | Android phones and tablets | Mobile AI on the phone. |
+| **Desktop app** | Windows 10 and 11 PCs | Mobile AI on the PC: chat, models, Voice Studio, Transcribe, Light, the AI Pool and the server, with the PC's own processor and memory. Unzip and start it. No installer. |
+| **Bootable app** | Any 64-bit PC, from a USB stick | The same desktop app, with no operating system to install. The stick carries its own small system, so the PC starts from the USB stick straight into Mobile AI. Windows is not needed, and the PC's own disks stay as they are unless you choose one for the pool's drive. |
+
+A PC with the desktop app or the bootable app is a full member of the AI Pool. Its cores, its memory and its storage join the pool, as a phone's do.
 
 ## What it does
 
@@ -55,8 +67,8 @@ Every release has three files. Take the one for your device from the [latest rel
 | File | For | What it is |
 |---|---|---|
 | `Mobile-AI-<version>-android-arm64.apk` | Android phones and tablets | The Mobile AI app. |
-| `Mobile-AI-PC-<version>-windows-x64.zip` | Windows PCs | The PC app. Unzip and start it. No installer. |
-| `Mobile-AI-Boot-<version>-x64.img.zip` | Any 64-bit PC | The bootable app. The PC starts from a USB stick straight into Mobile AI. Windows is not touched. |
+| `Mobile-AI-PC-<version>-windows-x64.zip` | Windows PCs | The desktop app. Unzip and start it. No installer. |
+| `Mobile-AI-Boot-<version>-x64.img.zip` | Any 64-bit PC | The bootable app: the same desktop app, with its own system on a USB stick. The PC starts from the stick straight into Mobile AI. Windows is not touched. |
 
 Each release also has `SHA256SUMS.txt`, with the SHA-256 hash of each file.
 
@@ -68,15 +80,15 @@ Each release also has `SHA256SUMS.txt`, with the SHA-256 hash of each file.
 2. Open it. If Android asks, allow installs from your browser or your file app.
 3. Open Mobile AI and pick a model.
 
-### Windows PC
+### Windows PC (desktop app)
 
 1. Download the PC zip and unzip it to a folder.
 2. Open the folder `Mobile AI` and start `Mobile AI.exe`.
 3. If Windows SmartScreen asks, select **More info**, then **Run anyway**.
 
-### Bootable USB stick
+### Bootable USB stick (bootable app)
 
-The bootable app turns any 64-bit PC into a part of the AI Pool. All of the PC's memory and processor go to the AI. It does not change the PC's own disks unless you choose a disk for the pool's drive.
+The bootable app is the desktop app with no operating system to install. It turns any 64-bit PC into a part of the AI Pool, also a PC with no Windows on it. All of the PC's memory and processor go to the AI. It does not change the PC's own disks unless you choose a disk for the pool's drive.
 
 1. Download the boot zip and unzip it. You get one `.img` file.
 2. Write the `.img` file to a USB stick of 4 GB or more with [balenaEtcher](https://etcher.balena.io/) or [Rufus](https://rufus.ie/). This erases the stick.
