@@ -22,7 +22,7 @@
 
 ## In one paragraph
 
-Mobile AI runs open AI models on hardware that you own: your phone, your PC, or a PC that starts from a USB stick. No cloud account and no subscription. Your prompts, your files and your answers stay on your devices. When one device is too small for a model, Mobile AI joins several devices into the **AI Pool**. The pool adds the processors, the memory and the storage of every device and runs the model as one computer.
+Mobile AI runs open AI models on hardware that you own: your phone, your PC, or a PC that starts from a USB stick. No cloud account and no subscription. The models, your chats and your files stay on your devices. When one device is too small for a model, Mobile AI joins several devices into the **AI Pool**. The pool adds the processors, the memory and the storage of every device and runs the model as one computer.
 
 ## What it does
 
@@ -34,7 +34,7 @@ Mobile AI runs open AI models on hardware that you own: your phone, your PC, or 
 | **Voice Studio** | Speech to text, text to speech and your own voices, with a consent recording before a voice is cloned. |
 | **Images and video** | Make images from text, and video from text and images, on the device. |
 | **Transcribe** | Turn recordings into text. |
-| **Server** | Use the device as an AI server on your network. It speaks the OpenAI and Ollama formats, so the tools that you use now connect with only an address. |
+| **Server** | Use the device as an AI server on your network. It speaks the OpenAI and Ollama formats, so the tools that you use now connect with the address and the API key. |
 | **Device** | See the memory, the battery, the heat and the speed of the device while models run. |
 
 ## The AI Pool
@@ -98,10 +98,12 @@ Bigger models need more memory. With the AI Pool, the memory of all devices coun
 
 ## Privacy
 
-- The models run on your devices. Your prompts and answers do not go to a cloud AI service.
-- No account and no sign-in.
-- Settings > Privacy has a network log of every call that the app makes, and a switch that blocks all internet use by the app.
-- An app lock with your fingerprint or face is available.
+- The models run on your devices. Your chats and files do not go to a cloud AI service.
+- No account and no sign-in. A Hugging Face read token is needed only for gated models.
+- The app goes online for web search and page reads when the model uses them, and for Hugging Face when you find or download a model.
+- Each tool that the model may use has its own switch in the chat settings. Web search is on until you turn it off.
+- Each tool run shows a card in the chat with what it asked and what came back. Each web request is also written to `web-log.txt` in the app's folder.
+- The server is off until you turn it on. Other devices reach it only when External access is on, and only with the API key. Its request log keeps no prompt text.
 
 ## Source code
 
