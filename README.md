@@ -36,6 +36,17 @@ Mobile AI is not only a phone app. It comes as three apps, and all three join th
 
 A PC with the desktop app or the bootable app is a full member of the AI Pool. Its cores, its memory and its storage join the pool, as a phone's do.
 
+### The desktop app
+
+<div align="center">
+
+<img src="docs/desktop/home.png" width="49%" alt="The desktop app's home screen: Light, Chat, Voice Studio, Images, Video, Transcribe, Models, This PC, Server, AI Pool and more"> <img src="docs/desktop/ai-pool.png" width="49%" alt="The AI Pool page on the PC: pick the disk for the pool's drive, then create or join a pool">
+<img src="docs/desktop/name-this-pc.png" width="49%" alt="The first start from the USB stick: name this PC for the pool"> <img src="docs/desktop/this-pc-system.png" width="49%" alt="This PC's system page of the bootable app: network, Wi-Fi, disks and power">
+
+<sub>Real screens of the desktop app. These were taken from the bootable app in a virtual PC: home, the AI Pool page, the first start from the USB stick, and the PC's own system page.</sub>
+
+</div>
+
 ## Watch it work
 
 <div align="center">
